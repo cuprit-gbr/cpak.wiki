@@ -33,19 +33,21 @@ https://github.com/cuprit-gbr/cpak/releases
 
 You can see required files by use of `--help`
 
-`cpak set-settings --help`
-`Usage: python -m cpak set-settings [OPTIONS]`
+```
+cpak set-settings --help
+Usage: python -m cpak set-settings [OPTIONS]
 
-  `Create file 'settings.ini'`
+  Create file 'settings.ini'
 
-`Options:`
-  `--api-key TEXT    your iDAI.open_data API Key  [required]`
-  `--url URL         your iDAI.open_data url  [required]`
-  `--owner-org TEXT  The owner organisation. (default: dai-external)`
-  `--username TEXT   Your Username, will be written to package-upload-log.json`
+Options:
+  --api-key TEXT    your iDAI.open_data API Key  [required]
+  --url URL         your iDAI.open_data url  [required]
+  --owner-org TEXT  The owner organisation. (default: dai-external)
+  --username TEXT   Your Username, will be written to package-upload-log.json
                     `[required]`
-  `--overwrite`
-  `--help            Show this message and exit.`
+  --overwrite
+  --help            Show this message and exit.
+```
 
 ![2022-12-24 12 12 58 PM](https://user-images.githubusercontent.com/20478652/209433583-88e8608e-a34a-486e-bdce-44d67f09a2b2.jpeg)
 
