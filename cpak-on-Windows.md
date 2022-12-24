@@ -12,7 +12,9 @@
 https://github.com/cuprit-gbr/cpak/releases
 (right click on the name cpak. [not the zip or tar.gz])
 
-![Bildschirmfoto 2022-12-24 um 11 45 38](https://user-images.githubusercontent.com/20478652/209433464-f69dbfc5-7804-44a3-8483-e6d5d1d422ba.png)
+![2022-12-24 01 06 16 PM](https://user-images.githubusercontent.com/20478652/209435763-fa0e86b9-4ae7-4bc4-b7d0-60d02d3e83de.jpeg)
+
+
 
 ## Save it to documents
 
@@ -21,13 +23,6 @@ https://github.com/cuprit-gbr/cpak/releases
 ## Open the command prompt:
  
 ![2022-12-24 12 20 02 PM](https://user-images.githubusercontent.com/20478652/209433533-ecb45ffd-534f-42a3-9503-d3b57b681359.jpeg)
-
-## Install a needed package on windows:
-
-`pip3 install colorama`
-
-
-![2022-12-24 12 05 31 PM](https://user-images.githubusercontent.com/20478652/209433553-824f03a1-c00d-43e2-89ee-9a83b73b6d59.jpeg)
 
 ## Create / set your settings. You get the API Key from repo.dainst.org admin backend:
 
